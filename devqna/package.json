@@ -1,0 +1,17 @@
+{
+  "name": "devqna",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Question and answer site for beginner programmers",
+  "workspaces": ["server", "client"],
+  "engines": { "node": ">=20.19.0" },
+  "scripts": {
+    "setup:env": "node scripts/setup-env.mjs",
+    "dev": "node scripts/dev.mjs",
+    "seed": "npm run seed -w server --",
+    "set-role": "npm run set-role -w server --",
+    "build": "npm run build -w client",
+    "start": "npm run start -w server",
+    "test": "npm run test -w server"
+  }
+}
